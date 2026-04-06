@@ -2,6 +2,7 @@
 
 The platform incorporates multiple functional components to support dynamic content interaction, user engagement, and efficient data retrieval.
 
+
 ## Custom Queries
 
 The system utilizes custom WordPress queries (WP_Query) to dynamically retrieve and display content across different sections of the site.
@@ -15,9 +16,8 @@ Key implementations include:
 
 These queries ensure that content is not static and updates automatically as new data is added.
 
--
 
-### User Roles and Access Control
+## User Roles and Access Control
 
 The platform supports multiple user roles with controlled access:
 
@@ -32,9 +32,8 @@ The platform supports multiple user roles with controlled access:
 
 This structure ensures both accessibility and controlled interaction.
 
----
 
-### Search Functionality
+## Search Functionality
 
 The system includes integrated search capabilities that allow users to quickly locate content across the platform.
 
@@ -42,23 +41,29 @@ The system includes integrated search capabilities that allow users to quickly l
 - Search results are dynamically generated based on matching content  
 - Enhances user experience by reducing navigation time  
 
----
+## Custom Plugins
 
-### Custom Plugins
-
-The platform incorporates custom-developed plugins to extend core functionality:
+The platform incorporates custom-developed plugins to extend core functionality and support interactive features.
 
 - Interactive Quiz Plugin  
-  Enables users to select answers and receive dynamic results, including recommended shows/movies  
+  Enables users to select answers and receive dynamic results, including recommended shows or movies based on their selections.
 
-- Additional Plugin Features  
-  Includes enhancements such as content interaction and extended functionality beyond default WordPress capabilities  
+- Additional Custom Plugin(s)  
+  Developed to enhance specific system features and extend default WordPress capabilities, supporting dynamic interaction and content behavior.
 
-These plugins contribute to a more interactive and engaging user experience.
+## Supporting Plugins
 
----
+In addition to custom plugins, the system utilizes selected WordPress plugins to enhance functionality:
 
-### Navigation and Interaction Features
+- Advanced Custom Fields (ACF)  
+  Used to define structured fields for custom post types such as shows, reviews, and quizzes.
+
+- Theme My Login  
+  Handles user authentication, including login, logout, and registration functionality.
+
+These plugins support the overall system by enabling structured data management and user interaction
+
+## Navigation and Interaction Features
 
 Several features were implemented to improve usability:
 
@@ -67,9 +72,8 @@ Several features were implemented to improve usability:
 - Dynamic menus for structured navigation  
 - Action buttons (e.g., Watch Now, Trailer) for direct interaction  
 
----
 
-### Content Interaction
+## Content Interaction
 
 The system supports user engagement through:
 
@@ -78,8 +82,7 @@ The system supports user engagement through:
 - Accessing related content through dynamic linking  
 - Commenting functionality on reviews (where enabled)  
 
----
 
-### Summary
+## Summary
 
 The integration of custom queries, user roles, plugins, and dynamic navigation ensures that the platform operates as a fully interactive and scalable system. These features collectively enhance usability, performance, and user engagement.
