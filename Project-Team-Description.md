@@ -6,7 +6,7 @@ The project was developed by a team of three members, with contributions varying
   Responsible for the overall system development, including backend and frontend implementation, WordPress customization, creation of custom post types, development of complex queries, integration of features, and PHP scripting.
 
 - Rahul Hosein – Contributor  
-  Contributed to plugin implementation and assisted with limited frontend and quiz-related features.
+  Contributed to plugin implementation and assisted with documentation.
 
 - Makayla Alexander – Contributor  
   Contributed to plugin implementation and assisted with content population within the platform.
