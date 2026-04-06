@@ -1,4 +1,3 @@
-}
 ## Website Goals
 
 The primary goal of this website is to provide a centralized platform for discovering and reviewing entertainment content such as movies, anime, and TV shows.
