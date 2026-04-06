@@ -1,12 +1,14 @@
-The project was developed collaboratively by a team with defined roles:
+## Project Team
 
-Rahul Hosein – Developer
-Responsible for frontend development and design, documentation, automation ,Blog posts and quizzes.
+The project was developed by a team of three members, with contributions varying across system development, plugin implementation, and content creation.
 
-Makayla Alexander – Frontend Designer
-Responsible for UI design, layout structuring, and styling of the website, content creation
+- Analisa Mohamed – Lead Developer  
+  Responsible for the overall system development, including backend and frontend implementation, WordPress customization, creation of custom post types, development of complex queries, integration of features, and PHP scripting.
 
-Analisa Mohammed – Backend Developer
-Responsible for backend development, WordPress customization, PHP scripting, automation setup, and search integration.
+- Rahul Hosein – Contributor  
+  Contributed to plugin implementation and assisted with limited frontend and quiz-related features.
 
-Each team member contributed to both development and content publishing over the project timeline.
+- Makayla Alexander – Contributor  
+  Contributed to plugin implementation and assisted with content population within the platform.
+
+Testing and final review of the system were carried out collaboratively.
