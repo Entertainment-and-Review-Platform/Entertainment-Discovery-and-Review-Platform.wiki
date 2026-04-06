@@ -2,7 +2,7 @@
 
 The platform incorporates multiple functional components to support dynamic content interaction, user engagement, and efficient data retrieval.
 
----
+
 
 ### Custom Queries
 
