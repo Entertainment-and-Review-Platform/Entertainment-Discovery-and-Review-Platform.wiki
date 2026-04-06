@@ -1,4 +1,4 @@
-## Project Team
+## Project Team Description
 
 The project was developed by a team of three members, with contributions varying across system development, plugin implementation, and content creation.
 
