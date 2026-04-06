@@ -2,9 +2,7 @@
 
 The platform incorporates multiple functional components to support dynamic content interaction, user engagement, and efficient data retrieval.
 
-
-
-### Custom Queries
+## Custom Queries
 
 The system utilizes custom WordPress queries (WP_Query) to dynamically retrieve and display content across different sections of the site.
 
@@ -17,7 +15,7 @@ Key implementations include:
 
 These queries ensure that content is not static and updates automatically as new data is added.
 
----
+-
 
 ### User Roles and Access Control
 
