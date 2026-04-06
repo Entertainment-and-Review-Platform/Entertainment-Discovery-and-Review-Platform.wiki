@@ -13,6 +13,8 @@ Key implementations include:
 - Filtering and organizing content based on post types  
 - Retrieving and displaying reviews related to specific shows/movies using relational fields  
 - Dynamically populating content on the Discover page  
+- Top Picks (Highest Rated Show/Movie)- Implemented within a custom shortcode plugin, this feature uses a custom WordPress query to retrieve and display the top-rated content. The query orders reviews based on their rating values and limits the results to the top three entries, allowing users to quickly identify highly recommended content.
+
 
 These queries ensure that content is not static and updates automatically as new data is added.
 
