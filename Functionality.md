@@ -26,11 +26,11 @@ The platform supports multiple user roles with controlled access:
 - Administrator  
   Full access to manage content, users, and system settings  
 
-- Registered Users  
+- Subscriber
   Can interact with content, participate in quizzes, and contribute where applicable  
 
-- Visitors  
-  Can browse content including shows, reviews, and quizzes without authentication  
+- Editor
+  Can browse and populate content including shows, reviews, and quizzes with authentication and approve comments. 
 
 This structure ensures both accessibility and controlled interaction.
 
