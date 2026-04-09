@@ -6,6 +6,6 @@ This project is a WordPress-based Entertainment Discovery and Review Platform fo
 
 The deployed version of the platform can be accessed here:
 
-https://palegoldenrod-sparrow-226609.hostingersite.com/
+https://silver-quetzal-409240.hostingersite.com/
 
 
